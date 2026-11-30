@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/escalay/selfhost-kit/compare/v1.3.0...v1.3.1) (2026-11-30)
+
+
+### Fixed
+
+* **release:** mirror a release by its version tag, also when run by hand ([#14](https://github.com/escalay/selfhost-kit/issues/14)) ([b703ffb](https://github.com/escalay/selfhost-kit/commit/b703ffbebfac4c8913ea19e023b3884852fd2adb))
+
 ## [1.3.0](https://github.com/escalay/selfhost-kit/compare/v1.2.1...v1.3.0) (2026-11-30)
 
 
