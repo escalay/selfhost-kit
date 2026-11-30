@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/escalay/selfhost-kit/compare/v1.2.1...v1.3.0) (2026-11-30)
+
+
+### New
+
+* **release:** copy each release to Docker Hub when asked ([#12](https://github.com/escalay/selfhost-kit/issues/12)) ([851dedc](https://github.com/escalay/selfhost-kit/commit/851dedc19f243eb14f8ab162e802b4e2c2fd7f6b))
+
 ## [1.2.1](https://github.com/escalay/selfhost-kit/compare/v1.2.0...v1.2.1) (2026-11-24)
 
 
